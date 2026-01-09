@@ -1,0 +1,3 @@
+image:
+  repository: 620360465576.dkr.ecr.us-east-1.amazonaws.com/nginx-sample
+  tag: "1.0.0"
